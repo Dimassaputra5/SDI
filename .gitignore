@@ -1,0 +1,14 @@
+# Python / uv / Jupyter / Env
+.venv/
+output/
+.env
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Ignore all Markdown files except README
+*.md
+!README.md
+!readme.md
